@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ofertas | Univers Geek</title>
+
+<link rel="stylesheet" href="../css/styles.css">
+<link rel="stylesheet" href="../css/ofertas.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header class="header">
+
+<div class="logo">
+    <img src="../images/WhatsApp Image 2026-02-01 at 9.04.54 AM.jpeg">
+</div>
+
+<nav class="nav">
+    <a href="../index.html">Inicio</a>
+    <a href="anime.html">categorias</a>
+    <a href="#">Ofertas</a>
+</nav>
+
+<div class="cart-icon" onclick="toggleCart()">
+    🛒 <span id="cart-count">0</span>
+</div>
+
+</header>
+
+
+<section class="offers-page">
+
+<h1>🔥 Ofertas Otaku 🔥</h1>
+<p class="subtitle">Descuentos especiales por tiempo limitado</p>
+
+<div class="offers-grid">
+
+<div class="offer-card">
+    <span class="badge">-30%</span>
+    <img src="../images/images.jpg">
+    <h3>Figura Naruto</h3>
+    <p class="old-price">€39.99</p>
+    <p class="price">€27.99</p>
+    <button onclick="addToCart('Figura Naruto Oferta', 27.99, '../images/images.jpg')">
+        Agregar
+    </button>
+</div>
+
+<div class="offer-card">
+    <span class="badge">-25%</span>
+    <img src="../images/images (1).jpg">
+    <h3>Figura Luffy</h3>
+    <p class="old-price">€44.99</p>
+    <p class="price">€33.99</p>
+    <button onclick="addToCart('Figura Luffy Oferta', 33.99, '../images/images (1).jpg')">
+        Agregar
+    </button>
+</div>
+
+<div class="offer-card">
+    <span class="badge">-20%</span>
+    <img src="../images/61NEEkkPavL._AC_SL400_.jpg">
+    <h3>Figura Goku</h3>
+    <p class="old-price">€49.99</p>
+    <p class="price">€39.99</p>
+    <button onclick="addToCart('Figura Goku Oferta', 39.99, '../images/61NEEkkPavL._AC_SL400_.jpg')">
+        Agregar
+    </button>
+</div>
+
+<div class="offer-card">
+    <span class="badge">-35%</span>
+    <img src="../images/images (2).jpg">
+    <h3>Figura Gojo</h3>
+    <p class="old-price">€54.99</p>
+    <p class="price">€35.99</p>
+    <button onclick="addToCart('Figura Gojo Oferta', 35.99, '../images/images (2).jpg')">
+        Agregar
+    </button>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PANEL CARRITO -->
+
+<div id="cart-panel" class="cart-panel">
+
+    <div class="cart-header">
+        <h2>🛒 Tu Carrito</h2>
+        <button class="close-cart" onclick="toggleCart()">✖</button>
+    </div>
+
+    <div id="cart-items"></div>
+
+    <div class="cart-footer">
+        <h3>Total: €<span id="cart-total">0</span></h3>
+        <button onclick="checkout()">Finalizar Compra</button>
+    </div>
+
+</div>
+
+<div id="cart-overlay" onclick="toggleCart()"></div>
+
+
+<footer id="contacto" class="footer">
+  <div class="footer-container">
+
+    <!-- Logo y descripción -->
+    <div class="footer-section">
+      <h2 class="footer-logo">Universe Geek</h2>
+      <p>
+        Tu tienda favorita de productos geek, anime y coleccionables.
+        Calidad, estilo y pasión en un solo lugar.
+      </p>
+    </div>
+
+    <!-- Enlaces rápidos -->
+    <div class="footer-section">
+      <h3>Enlaces</h3>
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="../componentes/anime.html">categorias</a></li>
+        <li><a href="../componentes/ofertas.html">Ofertas</a></li>
+      </ul>
+    </div>
+
+    <!-- Categorías -->
+    <div class="footer-section">
+      <h3>Categorías</h3>
+      <ul>
+        <li><a href="#">Figuras</a></li>
+        <li><a href="#">Ropa</a></li>
+        <li><a href="#">Accesorios</a></li>
+        <li><a href="#">Coleccionables</a></li>
+      </ul>
+    </div>
+
+    <!-- Contacto -->
+    <div class="footer-section">
+      <h3>Contacto</h3>
+      <p>Email: contacto@universegeek.com</p>
+      <p>Tel: +34 600 000 000</p>
+      <div class="social-icons">
+        <a href="#"><img src="../images/facebook.png" alt=""></a>
+        <a href="#"><img src="../images/instagram.png" alt=""></a>
+        <a href="#"><img src="../images/gorjeo.png" alt=""></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Universe Geek — Todos los derechos reservados</p>
+  </div>
+</footer>
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>
